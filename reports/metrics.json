@@ -1,0 +1,70 @@
+{
+  "auc": 0.8346,
+  "decline_threshold_pd": 0.35,
+  "accuracy_before": 0.744,
+  "accuracy_after_gender_mitigation": 0.7605,
+  "fairness_before": {
+    "gender": {
+      "demographic_parity_diff": 0.0772,
+      "equalized_odds_diff": 0.0581
+    },
+    "region": {
+      "demographic_parity_diff": 0.1037,
+      "equalized_odds_diff": 0.0894
+    },
+    "occupation": {
+      "demographic_parity_diff": 0.0509,
+      "equalized_odds_diff": 0.0982
+    }
+  },
+  "fairness_after_gender_mitigated": {
+    "gender": {
+      "demographic_parity_diff": 0.0508,
+      "equalized_odds_diff": 0.0396
+    },
+    "region": {
+      "demographic_parity_diff": 0.0852,
+      "equalized_odds_diff": 0.1044
+    },
+    "occupation": {
+      "demographic_parity_diff": 0.0402,
+      "equalized_odds_diff": 0.1372
+    }
+  },
+  "decline_rate_before": {
+    "gender": {
+      "Female": 0.471,
+      "Male": 0.394
+    },
+    "region": {
+      "Rural": 0.485,
+      "Semi-urban": 0.381,
+      "Urban": 0.39
+    },
+    "occupation": {
+      "Artisan": 0.441,
+      "Domestic work": 0.407,
+      "Farm labour": 0.452,
+      "Gig delivery": 0.401,
+      "Street vendor": 0.442
+    }
+  },
+  "decline_rate_after": {
+    "gender": {
+      "Female": 0.346,
+      "Male": 0.295
+    },
+    "region": {
+      "Rural": 0.36,
+      "Semi-urban": 0.275,
+      "Urban": 0.299
+    },
+    "occupation": {
+      "Artisan": 0.297,
+      "Domestic work": 0.31,
+      "Farm labour": 0.337,
+      "Gig delivery": 0.313,
+      "Street vendor": 0.326
+    }
+  }
+}
